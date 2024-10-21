@@ -2,6 +2,8 @@
 
 Esta wiki incluye conceptos relevantes destinados a abordar el <Diseño y Análisis de Algoritmos>
 
-|   **TEMA**      |                 **MATERIAL**                   |
-|-----------------|------------------------------------------------|                                                                                                       
-| Búsqueda en grafos       | [DFS: Búsqueda en profundidad](https://github.com/lfelipesales/recursos-isis1105/wiki/DFS:-DEPTH-FIRST-SEARCH-(B%C3%BAsqueda-en-profundidad))
+|        **TEMA**           |                 **MATERIAL**                   |
+|-----------------|----------------------------------------------------------|                                                                                                       
+| Búsqueda en grafos        | [DFS: Búsqueda en profundidad](https://github.com/lfelipesales/recursos-isis1105/wiki/DFS:-DEPTH-FIRST-SEARCH-(B%C3%BAsqueda-en-profundidad))
+|---------------------------|------------------------------------------------|   
+|                           | BFS: Búsqueda en anchura|   
