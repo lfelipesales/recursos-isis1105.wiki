@@ -2,5 +2,5 @@
 
 Esta wiki incluye conceptos relevantes destinados a abordar el <Diseño y Análisis de Algoritmos>
 
-| ID            | Nombre                                         |
-|---------------|------------------------------------------------|                                                                                                       
+|   **TEMA**      |                 **MATERIAL**                   |
+|-----------------|------------------------------------------------|                                                                                                       
