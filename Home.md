@@ -3,3 +3,5 @@
 Esta wiki incluye conceptos relevantes destinados a abordar el <Diseño y Análisis de Algoritmos>
 
 | ID            | Nombre                                         |
+|---------------|------------------------------------------------|
+| Buscar iniciativa        | Como usuario del sistema, quiero ver la información acerca de una iniciativa para conocer más sobre su propósito, actividades, miembros y eventos.                                                                                                                 |
