@@ -4,3 +4,4 @@ Esta wiki incluye conceptos relevantes destinados a abordar el <Diseño y Análi
 
 |   **TEMA**      |                 **MATERIAL**                   |
 |-----------------|------------------------------------------------|                                                                                                       
+| Búsqueda en grafos |
